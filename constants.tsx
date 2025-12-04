@@ -49,6 +49,7 @@ export const getIconComponent = (key: string): React.FC<{ className?: string }> 
 };
 
 export const INITIAL_EVENTS: import('./types').CalendarEvent[] = [
+  // --- 2024 Events ---
   {
     id: '1',
     title: 'بداية شهر رمضان المبارك',
@@ -56,7 +57,7 @@ export const INITIAL_EVENTS: import('./types').CalendarEvent[] = [
     type: 'hijri',
     isHoliday: true,
     icon: 'lantern',
-    description: 'أول أيام شهر رمضان المبارك. يبدأ الصيام من الفجر حتى غروب الشمس.'
+    description: 'أول أيام شهر رمضان المبارك 1445هـ. يبدأ الصيام من الفجر حتى غروب الشمس.'
   },
   {
     id: '2',
@@ -121,6 +122,7 @@ export const INITIAL_EVENTS: import('./types').CalendarEvent[] = [
     icon: 'mosque',
     description: 'ذكرى مولد سيد الخلق محمد صلى الله عليه وسلم.'
   },
+  // --- 2025 Events ---
   {
     id: '9',
     title: 'الإسراء والمعراج',
@@ -128,7 +130,79 @@ export const INITIAL_EVENTS: import('./types').CalendarEvent[] = [
     type: 'hijri',
     isHoliday: false,
     icon: 'mosque',
-    description: 'ذكرى رحلة الإسراء والمعراج للنبي محمد صلى الله عليه وسلم.'
+    description: 'ذكرى رحلة الإسراء والمعراج للنبي محمد صلى الله عليه وسلم 1446هـ.'
+  },
+  {
+    id: '10',
+    title: 'بداية شهر رمضان المبارك',
+    date: '2025-03-01',
+    type: 'hijri',
+    isHoliday: true,
+    icon: 'lantern',
+    description: 'أول أيام شهر رمضان المبارك 1446هـ.'
+  },
+  {
+    id: '11',
+    title: 'ليلة القدر',
+    date: '2025-03-27',
+    type: 'hijri',
+    isHoliday: true,
+    icon: 'quran',
+    description: 'ليلة مباركة خير من ألف شهر 1446هـ.'
+  },
+  {
+    id: '12',
+    title: 'عيد الفطر المبارك',
+    date: '2025-03-30',
+    type: 'hijri',
+    isHoliday: true,
+    icon: 'fireworks',
+    description: 'أول أيام عيد الفطر السعيد 1446هـ.'
+  },
+  {
+    id: '13',
+    title: 'يوم عرفة',
+    date: '2025-06-05',
+    type: 'hijri',
+    isHoliday: true,
+    icon: 'kaaba',
+    description: 'ركن الحج الأعظم 1446هـ.'
+  },
+  {
+    id: '14',
+    title: 'عيد الأضحى المبارك',
+    date: '2025-06-06',
+    type: 'hijri',
+    isHoliday: true,
+    icon: 'sheep',
+    description: 'عيد النحر 1446هـ.'
+  },
+  {
+    id: '15',
+    title: 'رأس السنة الهجرية 1447',
+    date: '2025-06-26',
+    type: 'hijri',
+    isHoliday: true,
+    icon: 'crescent',
+    description: 'بداية العام الهجري الجديد 1447 هـ.'
+  },
+  {
+    id: '16',
+    title: 'يوم عاشوراء',
+    date: '2025-07-05',
+    type: 'hijri',
+    isHoliday: false,
+    icon: 'info',
+    description: 'اليوم العاشر من محرم 1447هـ.'
+  },
+  {
+    id: '17',
+    title: 'المولد النبوي الشريف',
+    date: '2025-09-04',
+    type: 'hijri',
+    isHoliday: true,
+    icon: 'mosque',
+    description: 'ذكرى مولد سيد الخلق محمد صلى الله عليه وسلم 1447هـ.'
   }
 ];
 
